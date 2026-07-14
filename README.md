@@ -1,4 +1,5 @@
 🚀 Production-Style AWS Infrastructure using CloudFormation
+
 📌 Project Overview
 
 This project demonstrates how to provision a production-style AWS infrastructure using AWS CloudFormation (Infrastructure as Code). Instead of manually creating AWS resources through the AWS Management Console, the entire infrastructure is defined in a YAML template, making deployments automated, repeatable, and consistent.
@@ -66,6 +67,7 @@ Create Stack
 Upload:
 
 main.yaml
+
 4. Provide Stack Details
 
 Example:
