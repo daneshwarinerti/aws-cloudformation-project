@@ -5,32 +5,6 @@ This project demonstrates how to provision a production-style AWS infrastructure
 
 The project follows Infrastructure as Code (IaC) principles and showcases how CloudFormation can be used to deploy networking, compute, and load balancing resources in an organized and scalable manner.
 
-🏗️ Architecture
-                           Internet
-                               │
-                    Application Load Balancer
-                               │
-                      Target Group (HTTP:80)
-                               │
-                   Auto Scaling Group (2 EC2)
-                               │
-                     EC2 Launch Template
-                               │
-                      Security Group (80,22)
-                               │
-        ┌─────────────────────────────────────────┐
-        │                  VPC                    │
-        │           10.0.0.0/16                   │
-        │                                         │
-        │   Public Subnet 1      Public Subnet 2  │
-        │   10.0.1.0/24          10.0.2.0/24      │
-        │                                         │
-        └─────────────────────────────────────────┘
-                               │
-                    Internet Gateway
-                               │
-                        Route Table
-
 ☁️ AWS Services Used
 AWS CloudFormation
 Amazon VPC
